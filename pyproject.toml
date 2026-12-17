@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rag-mini"
+version = "1.0.0"
+description = "Dependency-free RAG building blocks: Markdown-aware chunking, BM25 retrieval and citation-ready prompt assembly."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Rahmat Ullah" }]
+keywords = ["rag", "bm25", "retrieval", "llm", "chunking"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.urls]
+Homepage = "https://github.com/rahmatanik/rag-mini"
+
+[project.scripts]
+rag-mini = "rag_mini.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
